@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "매일의 학습지",
-  "description": "직장과 일상에서 바로 쓰는 영어 회화·어휘 학습지 (Day 1 ~ Day 14, 하루 5문항)",
+  "description": "직장과 일상에서 바로 쓰는 영어 회화·어휘 학습지 (Day 1 ~ Day 14, 매일 1문항씩 누적)",
   "days": [
     {
       "day": 1,
@@ -200,6 +200,23 @@
           "explanation": "직장에서는 'I see it differently.'(저는 다르게 봅니다)처럼 부드럽게 시작한 뒤 근거를 제시하는 게 자연스러워요. 'You are wrong'은 상대를 공격하는 느낌을 줍니다.",
           "example": "I see it differently. I think we should test it first.",
           "exampleKo": "저는 다르게 봐요. 먼저 테스트해 봐야 한다고 생각해요."
+        },
+        {
+          "id": "d2q6",
+          "type": "meaning",
+          "typeLabel": "뜻 맞히기",
+          "prompt": "'Let's circle back on this later.'의 뜻으로 가장 알맞은 것은?",
+          "promptKo": "표현: circle back (on ~)",
+          "options": [
+            "이 주제는 여기서 끝내자.",
+            "이건 나중에 다시 이야기하자.",
+            "처음부터 다시 회의를 시작하자.",
+            "이 문제를 동그랗게 표시해 두자."
+          ],
+          "answer": 1,
+          "explanation": "'circle back (on ~)'은 회의에서 '잠시 넘겨 두고 나중에 다시 돌아와 다루다'라는 뜻이에요. 지금 결정하기 어렵거나 시간이 더 필요할 때 'Let's circle back on this later.'라고 말하면 됩니다.",
+          "example": "Let's circle back on the budget issue after lunch.",
+          "exampleKo": "예산 문제는 점심 먹고 다시 이야기해요."
         }
       ]
     },

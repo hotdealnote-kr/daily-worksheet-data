@@ -434,6 +434,23 @@
           "explanation": "예약자 이름을 말할 때는 'under the name + 이름'을 써요. 'I have a reservation under the name Kang.'이 정형 표현입니다.",
           "example": "I have a reservation for two under the name Kim.",
           "exampleKo": "두 명 예약했는데, 이름은 김입니다."
+        },
+        {
+          "id": "d4q6",
+          "type": "meaning",
+          "typeLabel": "뜻 맞히기",
+          "prompt": "'Can we split the bill?'의 뜻으로 가장 알맞은 것은?",
+          "promptKo": "표현: Can we split the bill?",
+          "options": [
+            "자리를 예약할 수 있을까요?",
+            "음식을 포장해 갈 수 있을까요?",
+            "계산서를 나눠서 각자 낼 수 있을까요?",
+            "메뉴판을 하나 더 주실 수 있을까요?"
+          ],
+          "answer": 2,
+          "explanation": "'split the bill'은 식당에서 계산서를 인원수대로 나눠 내는 것을 말해요. 'Can we split the bill?'은 '계산서를 나눠 낼 수 있나요?'라는 뜻으로, 더 정중하게는 'Could we split the bill, please?'라고 합니다. 미국식으로는 bill 대신 check를 써도 됩니다.",
+          "example": "Excuse me, can we split the bill? Three ways, please.",
+          "exampleKo": "실례합니다, 계산서를 나눠 낼 수 있을까요? 세 명이서 나눠 주세요."
         }
       ]
     },

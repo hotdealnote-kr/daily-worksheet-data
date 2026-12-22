@@ -551,6 +551,23 @@
           "explanation": "'calendar invite'는 캘린더 초대(일정 초대)라는 뜻이에요. 'I'll send you ~'로 약속을 마무리하면 깔끔합니다.",
           "example": "Great, I'll send you a calendar invite right after this call.",
           "exampleKo": "좋아요, 통화 끝나고 바로 캘린더 초대 보낼게요."
+        },
+        {
+          "id": "d5q6",
+          "type": "meaning",
+          "typeLabel": "뜻 맞히기",
+          "prompt": "'I'm double-booked at 3 p.m.'의 뜻으로 가장 알맞은 것은?",
+          "promptKo": "표현: double-booked",
+          "options": [
+            "오후 3시에 두 사람을 따로따로 만나요.",
+            "오후 3시에 회의실을 두 개 예약했어요.",
+            "오후 3시에 같은 시간에 두 일정이 겹쳐요.",
+            "오후 3시에 예약이 두 번 취소됐어요."
+          ],
+          "answer": 2,
+          "explanation": "'double-booked'는 같은 시간에 두 개 이상의 약속이나 일정이 겹쳐 있다는 뜻이에요. 원래 '예약을 두 개 잡다'에서 나온 말로, 일정을 조정할 때 'I'm double-booked at 3 p.m. Could we meet at 4 instead?'처럼 씁니다.",
+          "example": "I'm double-booked on Tuesday morning, so could we meet in the afternoon instead?",
+          "exampleKo": "화요일 오전에는 일정이 겹쳐서, 대신 오후에 만날 수 있을까요?"
         }
       ]
     },

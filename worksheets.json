@@ -668,6 +668,23 @@
           "explanation": "'Can everyone see my screen?'이 화면 공유를 확인하는 표준 표현이에요. see를 watch로 바꾸면 어색해집니다.",
           "example": "Can everyone see my screen? Let me know if it's too small.",
           "exampleKo": "제 화면 다들 보이시나요? 너무 작으면 말씀해 주세요."
+        },
+        {
+          "id": "d6q6",
+          "type": "fill",
+          "typeLabel": "빈칸 채우기",
+          "prompt": "Could you ____ on a second? I need to check your order number.",
+          "promptKo": "잠시만 기다려 주실 수 있나요? 주문 번호를 확인해 볼게요.",
+          "options": [
+            "wait",
+            "hold",
+            "keep",
+            "stay"
+          ],
+          "answer": 1,
+          "explanation": "전화에서 '잠시만 기다려 주세요'는 'hold on'을 써요. hold on은 '붙잡고 기다리다'라는 뜻으로 전화 통화 중에 자주 쓰입니다. wait는 자동사라 'wait a second'처럼 쓰지만 'wait on a second'라고는 하지 않아요. keep on은 '계속 ~하다', stay on은 '끊지 않고 전화에 머물다'라는 뜻이라 이 문장에는 어색합니다.",
+          "example": "Could you hold on a second? I'll check if she's available.",
+          "exampleKo": "잠시만 기다려 주실 수 있나요? 그분이 지금 통화 가능하신지 확인해 볼게요."
         }
       ]
     },

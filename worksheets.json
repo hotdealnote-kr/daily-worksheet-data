@@ -902,6 +902,23 @@
           "explanation": "'환불을 받다'는 get a refund예요. 'Could I get a refund for ~?'가 매장에서 가장 무난한 표현입니다.",
           "example": "Could I get a refund for this jacket? I have the receipt.",
           "exampleKo": "이 재킷 환불받을 수 있나요? 영수증 있어요."
+        },
+        {
+          "id": "d8q6",
+          "type": "meaning",
+          "typeLabel": "뜻 맞히기",
+          "prompt": "'within walking distance'의 뜻으로 가장 알맞은 것은?",
+          "promptKo": "표현: within walking distance",
+          "options": [
+            "택시를 타야 할 정도로 먼 거리이다",
+            "걸어갈 수 있을 만큼 가까운 거리이다",
+            "방향이 반대라서 갈 수 없는 곳이다",
+            "한 번에 환승 없이 갈 수 있는 거리이다"
+          ],
+          "answer": 1,
+          "explanation": "'within walking distance'는 '걸어갈 수 있는 거리, 도보권'이라는 뜻이에요. 길을 묻거나 설명할 때 'It's within walking distance.'라고 하면 '걸어서 갈 만큼 가까워요'라는 뜻입니다.",
+          "example": "Don't take a taxi — the station is within walking distance.",
+          "exampleKo": "택시 타지 마세요. 역은 걸어갈 수 있는 거리에 있어요."
         }
       ]
     },

@@ -1019,6 +1019,23 @@
           "explanation": "'I just wanted to let you know ~'는 '미리 말씀드리고 싶어서요'라는 정중한 도입 표현이에요.",
           "example": "I just wanted to let you know I'll be arriving after midnight.",
           "exampleKo": "자정 넘어 도착할 것 같아 미리 말씀드려요."
+        },
+        {
+          "id": "d9q6",
+          "type": "meaning",
+          "typeLabel": "뜻 맞히기",
+          "prompt": "'baggage claim'의 뜻으로 가장 알맞은 것은?",
+          "promptKo": "표현: baggage claim",
+          "options": [
+            "탑승 수속을 하는 카운터",
+            "비행기에서 내린 짐을 찾는 곳",
+            "출국 심사를 받는 곳",
+            "환승 항공기를 기다리는 라운지"
+          ],
+          "answer": 1,
+          "explanation": "'baggage claim'은 공항에서 비행기에서 내린 짐을 찾는 '수하물 찾는 곳'이에요. 짐을 부치는 곳은 check-in counter, 짐을 찾는 곳은 baggage claim이라고 구분해서 기억하면 좋아요.",
+          "example": "After landing, go straight to baggage claim to pick up your suitcase.",
+          "exampleKo": "비행기에서 내리면 바로 수하물 찾는 곳으로 가서 가방을 찾으세요."
         }
       ]
     },

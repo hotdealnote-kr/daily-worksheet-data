@@ -1136,6 +1136,23 @@
           "explanation": "병원 진료 예약은 'make an appointment with + 의사'로 말해요. 'I'd like to ~'로 정중하게 시작하면 좋습니다.",
           "example": "I'd like to make an appointment with Dr. Park for next week.",
           "exampleKo": "박 선생님과 다음 주 진료 예약을 잡고 싶어요."
+        },
+        {
+          "id": "d10q6",
+          "type": "meaning",
+          "typeLabel": "뜻 맞히기",
+          "prompt": "'I'm running a slight fever.'의 뜻은?",
+          "promptKo": "표현: run a fever",
+          "options": [
+            "약간 열이 나요.",
+            "조금 땀이 나요.",
+            "열심히 뛰고 있어요.",
+            "약 기운이 돌아요."
+          ],
+          "answer": 0,
+          "explanation": "'run a fever'는 '열이 나다'라는 뜻이에요. slight를 붙여서 '미열이 있다'고 말할 때 아주 자주 씁니다.",
+          "example": "I'm running a slight fever, so I should stay home and rest.",
+          "exampleKo": "미열이 조금 있어서 집에서 쉬어야 할 것 같아요."
         }
       ]
     },

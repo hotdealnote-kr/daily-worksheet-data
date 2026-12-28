@@ -1253,6 +1253,23 @@
           "explanation": "'I understand where you're coming from'(무슨 말씀인지 이해해요)은 상대를 존중하면서 반박을 시작하는 표현이에요.",
           "example": "I understand where you're coming from, but the timeline is too tight for us.",
           "exampleKo": "무슨 말씀인지 이해하지만, 저희 일정은 너무 빡빡해요."
+        },
+        {
+          "id": "d11q6",
+          "type": "meaning",
+          "typeLabel": "뜻 맞히기",
+          "prompt": "'Let's meet halfway on the schedule.'의 뜻은?",
+          "promptKo": "표현: meet (someone) halfway",
+          "options": [
+            "일정을 절반으로 줄입시다.",
+            "일정은 서로 반씩 양보해서 맞춥시다.",
+            "일정 회의를 중간에 끝냅시다.",
+            "일정을 반나절 뒤로 미룹시다."
+          ],
+          "answer": 1,
+          "explanation": "'meet someone halfway'는 상대와 내가 절반씩 양보해 '서로 한 발씩 물러나 타협하다'라는 뜻이에요.",
+          "example": "If you can lower the fee slightly, I'll meet you halfway and sign a two-year contract.",
+          "exampleKo": "수수료를 조금 낮춰 주시면 저도 한 발 양보해서 2년 계약으로 진행할게요."
         }
       ]
     },

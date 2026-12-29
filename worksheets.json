@@ -1370,6 +1370,23 @@
           "explanation": "'Let me check the data and get back to you.'(자료를 확인한 뒤 다시 말씀드리겠습니다)는 모르는 질문에 대한 신뢰감 있는 대응이에요.",
           "example": "That's a great question. Let me check and get back to you by tomorrow.",
           "exampleKo": "좋은 질문이에요. 확인해서 내일까지 말씀드릴게요."
+        },
+        {
+          "id": "d12q6",
+          "type": "fill",
+          "typeLabel": "빈칸 채우기",
+          "prompt": "Before we ____ up, I'd like to take a few questions.",
+          "promptKo": "마무리하기 전에 질문 몇 가지 받을게요.",
+          "options": [
+            "wrap",
+            "make",
+            "take",
+            "hold"
+          ],
+          "answer": 0,
+          "explanation": "'wrap up'은 '마무리하다, 끝내다'라는 뜻의 구동사예요. 발표나 회의를 끝내기 전에 정리하거나 질문을 받을 때 'Before we wrap up, ...'처럼 자주 씁니다.",
+          "example": "Let's wrap up the meeting with a quick summary.",
+          "exampleKo": "간단한 요약으로 회의를 마무리합시다."
         }
       ]
     },

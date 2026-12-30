@@ -1487,6 +1487,23 @@
           "explanation": "'Something came up.'은 '급한 일이 생겼어요'라는 뜻이에요. 'Can we reschedule?'로 다시 잡자고 제안하면 부담이 줄어듭니다.",
           "example": "I'm so sorry, something came up. Can we reschedule for next week?",
           "exampleKo": "정말 미안해요, 급한 일이 생겼어요. 다음 주로 다시 잡을 수 있을까요?"
+        },
+        {
+          "id": "d13q6",
+          "type": "meaning",
+          "typeLabel": "뜻 맞히기",
+          "prompt": "'I'm down for that!'의 뜻으로 가장 알맞은 것은?",
+          "promptKo": "표현: I'm down for that!",
+          "options": [
+            "그 일 때문에 기분이 가라앉았어.",
+            "그 제안 완전 좋아, 나도 같이할게!",
+            "그 약속은 포기하고 내려놓을래.",
+            "그 장소는 아래층에 있어."
+          ],
+          "answer": 1,
+          "explanation": "'I'm down (for ~)'은 '나도 좋아, 같이할래!'라는 아주 흔한 구어 표현이에요. 친구나 동료가 저녁이나 한잔을 제안할 때 가볍게 수락하며 씁니다.",
+          "example": "Want to grab ramen after work? — Sure, I'm down for that!",
+          "exampleKo": "퇴근하고 라멘 먹을래? — 좋아, 나도 갈래!"
         }
       ]
     },

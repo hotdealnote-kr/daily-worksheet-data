@@ -1604,6 +1604,23 @@
           "explanation": "'I'm not entirely sure about that.'은 '그건 좀 확신이 없어요'라는 부드러운 반대 표현이에요.",
           "example": "I'm not entirely sure about that. Can we double-check the numbers?",
           "exampleKo": "그건 좀 확신이 없어요. 숫자를 다시 확인해 볼까요?"
+        },
+        {
+          "id": "d14q6",
+          "type": "meaning",
+          "typeLabel": "뜻 맞히기",
+          "prompt": "'I have mixed feelings about moving to a new team.'의 뜻은?",
+          "promptKo": "표현: have mixed feelings about ~",
+          "options": [
+            "새 팀으로 옮기는 게 무조건 좋아요.",
+            "새 팀으로 옮기는 것에 대해 기대도 되고 걱정도 돼요.",
+            "새 팀 사람들은 성격이 다 달라서 헷갈려요.",
+            "새 팀으로 옮기는 걸 이미 포기했어요."
+          ],
+          "answer": 1,
+          "explanation": "'have mixed feelings about ~'은 어떤 일에 대해 좋은 마음과 걱정/아쉬운 마음이 섞여 있다는 뜻이에요. 설렘과 부담이 함께 있을 때 자연스럽게 씁니다.",
+          "example": "I have mixed feelings about starting a new year so quickly.",
+          "exampleKo": "새해가 벌써 시작된다니 기쁘기도 하고 아쉽기도 해요."
         }
       ]
     }

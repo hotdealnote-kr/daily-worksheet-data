@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "매일의 학습지",
-  "description": "직장과 일상에서 바로 쓰는 영어 회화·어휘 학습지 (Day 1 ~ Day 14, 매일 1문항씩 누적)",
+  "description": "직장과 일상에서 바로 쓰는 영어 회화·어휘 학습지 (Day 1 ~ Day 15, 매일 1문항씩 누적)",
   "days": [
     {
       "day": 1,
@@ -1621,6 +1621,37 @@
           "explanation": "'have mixed feelings about ~'은 어떤 일에 대해 좋은 마음과 걱정/아쉬운 마음이 섞여 있다는 뜻이에요. 설렘과 부담이 함께 있을 때 자연스럽게 씁니다.",
           "example": "I have mixed feelings about starting a new year so quickly.",
           "exampleKo": "새해가 벌써 시작된다니 기쁘기도 하고 아쉽기도 해요."
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "title": "새해 목표·계획 세우기",
+      "subtitle": "New Year Goals & Plans",
+      "difficulty": "보통",
+      "estimatedMinutes": 2,
+      "summary": "새해 결심과 꾸준한 실천 계획을 자연스럽게 말하는 표현을 익혀요.",
+      "keyPoints": [
+        "stick to ~",
+        "New Year's resolution"
+      ],
+      "questions": [
+        {
+          "id": "d15q1",
+          "type": "fill",
+          "typeLabel": "빈칸 채우기",
+          "prompt": "My goal this year is to ____ to my workout routine.",
+          "promptKo": "올해 목표는 운동 루틴을 꾸준히 지키는 거예요.",
+          "options": [
+            "stick",
+            "stay",
+            "keep",
+            "hold"
+          ],
+          "answer": 0,
+          "explanation": "'(계획·루틴을) 꾸준히 지키다, 고수하다'는 'stick to ~'예요. keep/hold는 바로 뒤에 목적어가 오고, stay는 보통 stay on track처럼 씁니다.",
+          "example": "It's hard to stick to a New Year's resolution past January.",
+          "exampleKo": "새해 결심을 1월 지나서까지 꾸준히 지키기는 어렵죠."
         }
       ]
     }
